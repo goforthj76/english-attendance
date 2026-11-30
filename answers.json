@@ -183,6 +183,14 @@
         "False"
       ],
       "answer": "True"
+    },
+    {
+      "question": "A fragment is an incomplete sentence.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
     }
   ],
   "lastManualTrigger": "2026-11-30"
