@@ -191,6 +191,14 @@
         "False"
       ],
       "answer": "True"
+    },
+    {
+      "question": "A simile does not use the words \"like\" or \"as\" to compare.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "False"
     }
   ],
   "lastManualTrigger": "2026-12-01"
