@@ -199,6 +199,14 @@
         "False"
       ],
       "answer": "False"
+    },
+    {
+      "question": "Which dramatic convention is a long speech by one character to others?",
+      "options": [
+        "Aside",
+        "Monologue"
+      ],
+      "answer": "Monologue"
     }
   ],
   "lastManualTrigger": "2026-12-02"
