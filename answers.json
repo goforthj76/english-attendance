@@ -207,6 +207,14 @@
         "Monologue"
       ],
       "answer": "Monologue"
+    },
+    {
+      "question": "An aside is intended to be heard by the audience but not by other characters.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
     }
   ],
   "lastManualTrigger": "2026-12-03"
