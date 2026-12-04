@@ -215,6 +215,14 @@
         "False"
       ],
       "answer": "True"
+    },
+    {
+      "question": "Which poetic element refers to the pattern of rhyming lines?",
+      "options": [
+        "Imagery",
+        "Rhyme scheme"
+      ],
+      "answer": "Rhyme scheme"
     }
   ],
   "lastManualTrigger": "2026-12-04"
