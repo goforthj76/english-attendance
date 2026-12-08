@@ -223,6 +223,14 @@
         "Rhyme scheme"
       ],
       "answer": "Rhyme scheme"
+    },
+    {
+      "question": "Imagery appeals to the reader's senses.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
     }
   ],
   "lastManualTrigger": "2026-12-08"
