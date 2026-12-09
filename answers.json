@@ -231,6 +231,14 @@
         "False"
       ],
       "answer": "True"
+    },
+    {
+      "question": "Which sentence uses commas correctly?",
+      "options": [
+        "After dinner we watched, a movie.",
+        "After dinner, we watched a movie."
+      ],
+      "answer": "After dinner, we watched a movie."
     }
   ],
   "lastManualTrigger": "2026-12-09"
