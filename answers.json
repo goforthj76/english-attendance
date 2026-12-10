@@ -239,6 +239,14 @@
         "After dinner, we watched a movie."
       ],
       "answer": "After dinner, we watched a movie."
+    },
+    {
+      "question": "A compound sentence contains two independent clauses.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": "True"
     }
   ],
   "lastManualTrigger": "2026-12-10"
